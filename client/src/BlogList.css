@@ -1,0 +1,114 @@
+/* GLOBAL RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #232526 0%, #414345 100%);
+  color: #f4f4f4;
+  font-family: 'Inter', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  line-height: 1.7;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* MAIN BLOG CONTAINER */
+.blog-list {
+  max-width: 700px;
+  margin: 4rem auto 2rem auto;
+  padding: 2rem 1.5rem;
+  background: rgba(255,255,255,0.05);
+  border-radius: 18px;
+  box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.25);
+  backdrop-filter: blur(6px);
+  border: 1px solid rgba(255,255,255,0.08);
+}
+
+/* BLOG HEADER */
+.blog-list h2 {
+  text-align: center;
+  font-size: 2.7rem;
+  font-weight: 800;
+  margin-bottom: 2.5rem;
+  color: #fff;
+  letter-spacing: -1px;
+  text-shadow: 0 2px 16px rgba(88,166,255,0.08);
+}
+
+/* BLOG CARD */
+.blog-card {
+  background: rgba(34, 40, 49, 0.95);
+  border-radius: 16px;
+  padding: 2rem 1.5rem;
+  margin-bottom: 2rem;
+  border: 1px solid #31363f;
+  box-shadow: 0 4px 24px rgba(88, 166, 255, 0.09);
+  transition: transform 0.18s cubic-bezier(.4,2,.6,1), box-shadow 0.18s, border-color 0.18s;
+  position: relative;
+}
+
+.blog-card:hover {
+  transform: translateY(-8px) scale(1.015);
+  border-color: #58a6ff;
+  box-shadow: 0 8px 32px rgba(88, 166, 255, 0.18);
+}
+
+/* TITLE */
+.blog-card h3 {
+  margin-top: 0;
+  margin-bottom: 0.7rem;
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: #58a6ff;
+  cursor: pointer;
+  transition: color 0.18s;
+  letter-spacing: -0.5px;
+}
+
+.blog-card h3:hover {
+  color: #79c0ff;
+  text-decoration: underline;
+}
+
+/* DATE */
+.blog-card .date {
+  font-size: 0.98rem;
+  color: #b1bac4;
+  margin-bottom: 1.1rem;
+  display: block;
+  font-style: italic;
+}
+
+/* EXCERPT */
+.blog-card p {
+  margin: 0;
+  color: #e6edf3;
+  font-size: 1.08rem;
+  line-height: 1.7;
+}
+
+/* EMPTY STATE */
+.blog-list p {
+  text-align: center;
+  color: #8b949e;
+  font-size: 1.13rem;
+  margin-top: 2rem;
+}
+
+/* Responsive */
+@media (max-width: 800px) {
+  .blog-list {
+    max-width: 98vw;
+    padding: 1rem 0.5rem;
+  }
+  .blog-card {
+    padding: 1.2rem 0.7rem;
+  }
+  .blog-list h2 {
+    font-size: 2rem;
+  }
+}
